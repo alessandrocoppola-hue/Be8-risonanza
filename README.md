@@ -19,8 +19,8 @@ figura_fit.py	Disegna la figura del fit a partire dai due file di testo.
 I due programmi principali in Python sono divisi in passi, che si accendono e si spengono con gli interruttori FAI_PASSO_... e FAI_FIGURA_... in testa al file. Ogni passo stampa i propri risultati accanto ai valori attesi: se coincidono, il calcolo è stato riprodotto.
 
 Che cosa serve
-Python 3 con i pacchetti di requirements.txt:
-pip install -r requirements.txt
+Python 3 con i pacchetti di requisiti.txt:
+pip install -r requisiti.txt
 Un compilatore C++17 (ad esempio g++) per i due programmi in C++.
 
 Versioni con cui i risultati sono stati verificati: g++ 13.3, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, mpmath 1.4.1.
