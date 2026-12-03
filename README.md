@@ -57,6 +57,14 @@ Riferimenti
 Filandri et al., Phys. Rev. C 112, 044006 (2025): il potenziale.
 S. A. Afzal, A. A. Z. Ahmad, S. Ali, Rev. Mod. Phys. 41, 247 (1969): gli sfasamenti misurati.
 M. Pillai, J. Goglio, T. G. Walker, Am. J. Phys. 80, 1017 (2012): il Numerov matriciale.
+
+
+Parte del codice è stata scritta con l'ausilio di un assistente basato su un modello LLM (in particolare
+le funzioni di Coulomb in C++, la ricerca delle radici, la produzione delle
+figure). Tutte le funzioni sono state verificate dall'autore con i
+controlli descritti sopra.
+
+
 Licenza
 
 Codice distribuito con licenza MIT (file LICENSE).
